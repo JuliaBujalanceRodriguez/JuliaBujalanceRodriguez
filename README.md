@@ -1,5 +1,5 @@
 > [!NOTE]
-> ## ¡Hola, soy Julia! <a href="https://linkedin.com/in/juliabujalancerodriguez"><img src="https://img.icons8.com/color/48/linkedin.png" width="30" alt="LinkedIn" align="center"></a>&nbsp;<a href="mailto:&#106;&#117;&#108;&#105;&#97;&#98;&#117;&#106;&#97;&#108;&#97;&#110;&#99;&#101;&#114;&#111;&#100;&#114;&#105;&#103;&#117;&#101;&#122;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;"><img src="https://img.icons8.com/color/48/gmail-new.png" width="30" alt="Email" align="center"></a>
+> <h2>¡Hola, soy Julia! &nbsp;<a href="https://linkedin.com/in/juliabujalancerodriguez"><img src="https://skillicons.dev/icons?i=linkedin" width="26" /></a>&nbsp;<a href="https://tinyurl.com/contact-juliabujalance"><img src="https://skillicons.dev/icons?i=gmail&per=rounded" width="26" /></a></h2>
 >
 > <p align="justify">
 > Titulada en <strong>Desarrollo de Aplicaciones Multiplataforma</strong> junto con una especialización en <strong>Ciberseguridad en Entornos de las Tecnologías de la Información</strong>, centrada en crear software de calidad.
@@ -9,7 +9,7 @@
 
 ### `Working?`
 
-**Analista de Datos de Teledetección** en <a href="https://quantalab.ias.csic.es" target="_blank"><img src="https://api.iconify.design/material-symbols:wifi.svg?color=%23E6B800" width="12" height="12" style="vertical-align: middle;" alt="Wifi"></a>**${\color{#003366}\text{Quanta}}\hspace{-0.08em}{\color{#E6B800}\text{Lab}}$**.<br>
+**Analista de Datos de Teledetección** en **${\color{#003366}\text{Quanta}}\hspace{-0.08em}{\color{#E6B800}\text{Lab}}$** *([quantalab.ias.csic.es](https://quantalab.ias.csic.es))*.
 *Optimización del procesamiento de datos espaciales obtenidos mediante cámara hiperespectral.*
 
 <ul>
@@ -20,7 +20,7 @@
 </ul>
 
 <p align="justify">
-  Anteriormente participé en la <strong>migración de un sistema heredado en Access</strong> a una <strong>aplicación web moderna</strong> desarrollada con <strong>Python</strong>; haciendo uso de <strong>Flet</strong> (UI basada en Flutter) para el frontend, <strong>Django</strong> para el backend y <strong>SQL Server</strong> para la gestión de la base de datos de la empresa <strong>${\color{#5A5A5A}\text{Campiña}}\hspace{-0.08em}{\color{#A8C61C}\text{Verde}}$</strong> Ecosol, S.L.
+  Anteriormente participé en la <strong>migración de un sistema heredado en Access</strong> a una <strong>aplicación web moderna</strong> desarrollada con <strong>Python</strong>; haciendo uso de <strong>Flet</strong> (UI basada en Flutter) para el frontend, <strong>Django</strong> para el backend y <strong>SQL Server</strong> para la gestión de la base de datos de la empresa <strong>${\color{#5A5A5A}\text{Campiña}}\hspace{-0.08em}{\color{#A8C61C}\text{Verde}}$</strong> Ecosol, S.L <em>(actualmente integrada en Eurogroup)</em>.
 </p>
 
 Durante este proyecto trabajé especialmente en:
