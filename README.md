@@ -9,7 +9,7 @@
 
 ### `Working?`
 
-**Analista de Datos de Teledetección** en **${\color{#003366}\text{Quanta}}\hspace{-0.08em}{\color{#E6B800}\text{Lab}}$** *([quantalab.ias.csic.es](https://quantalab.ias.csic.es))*.
+**Analista de Datos de Teledetección** en **${\color{#003366}\text{Quanta}}\hspace{-0.08em}{\color{#E6B800}\text{Lab}}$** *([quantalab.ias.csic.es](https://quantalab.ias.csic.es))*.<br>
 *Optimización del procesamiento de datos espaciales obtenidos mediante cámara hiperespectral.*
 
 <ul>
